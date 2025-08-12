@@ -1,0 +1,3 @@
+Laptop;Open
+computer;Done
+bag;Open
